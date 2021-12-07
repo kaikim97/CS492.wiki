@@ -1,6 +1,3 @@
-# API Specification
-
-
 ## Halls
 Implemented in [server/routes/halls.js](https://github.com/kaikim97/CS492/blob/master/server/routes/halls.js)
 <br>
@@ -141,22 +138,3 @@ Use this request to delete a reservation object having specific reservation ID a
 <br>
 <br>
 
-
-# References
-
-
-
-
-# Contributors
-## Frontend
-### Seokhwan Kim
-* graphQL
-* 
-## Backend
-### Chani Jung
-* Halls API implementation
-* 
-
-
-
-# Code Ownership
