@@ -20,9 +20,9 @@ CS492/
 │  ├── library
 │  │    ├── CustomButton.js [Sewon]
 │  │    └── Ticket.js [Sewon]
-│  ├ api.js [Seokhwan]
-│  ├ context.js [Seokhwan]
-│  └ apolloSetup.js [Seokhwan]
+│  ├── api.js [Seokhwan]
+│  ├── context.js [Seokhwan]
+│  └── apolloSetup.js [Seokhwan]
 │
 └─ server/
    ├── graphql
