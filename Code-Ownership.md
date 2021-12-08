@@ -1,6 +1,6 @@
 ```bash
 CS492/
-├─ client/
+├─ src/
 │  ├── data
 │  │   ├── movies
 │  │   └── seats-kaist.json
