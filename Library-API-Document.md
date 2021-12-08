@@ -1,6 +1,3 @@
-# Library API Document
-
-
 ## CustomButton.js
 
 CustomButton component는 아래의 4가지를 props로 받습니다. 
