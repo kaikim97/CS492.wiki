@@ -6,7 +6,7 @@
 CustomButton component는 아래의 4가지를 props로 받습니다. 
 
 ```bash
-  const { name, disabled, onClick, width } = props;
+   const { name, disabled, onClick, width } = props;
 ```
 - name(String) : 버튼에 보여질 텍스트
 - disabled(Boolean) : true이면 버튼 비활성화, false이면 버튼 활성화
@@ -32,7 +32,7 @@ ex) 영화 선택 화면에서 날짜, 시간, 좌석 선택 화면으로 넘어
 Ticket component는 아래의 5가지를 props로 받습니다. 
 
 ```bash
-const { title, date, time, seats, price } = props;
+   const { title, date, time, seats, price } = props;
 ```
 - title(String) : 영화 제목
 - date(String) : 길이 8의 String 으로 나타낸 날짜 정보 ex)"20211201"
