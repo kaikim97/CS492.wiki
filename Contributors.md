@@ -1,3 +1,4 @@
+# Contributors
 ## Frontend
 ### Seokhwan Kim
 * GraphQL setup
@@ -18,6 +19,14 @@
 ## Backend
 ### Kyeonghun Kim
 * Database Management
+  * MongoDB Atlas creation & connection
+  * Upload hall data instances
 * Reservation API implementation
+  * Creation/deletion of reservation
+  * Retrieving reservations
+
 ### Chani Jung
 * Halls API implementation
+  * Creation/deletion of movie halls
+  * Retrieving halls information
+  * Preoccupying and automatic release of seats
