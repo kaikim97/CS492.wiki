@@ -1,6 +1,3 @@
-# Library Interface Document
-
-
 ## CustomButton.js
 
 상단바의 "예약조회" 버튼을 제외한 나머지 버튼에 대한 라이브러리입니다. 
